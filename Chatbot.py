@@ -32,7 +32,7 @@ SYSTEM_MESSAGE: Final[Dict] = {
 }
 
 st.set_page_config(
-    page_icon="👋",
+    page_icon="",
     page_title=TITLE,
     layout="centered",
 )
