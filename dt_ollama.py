@@ -20,7 +20,7 @@ from ollama import (
 from dt_lm import KEY_NAME_TEMPRETURE
 from dt_utility import prevent_direct_execution
 
-VERSION: Final[str] = "3.0.2"
+VERSION: Final[str] = "0.1.0"
 
 MODEL_TEMPERATURE: Final[float] = 0.7
 MODEL_NAME: Final[str] = "gemma3:1b".replace(" ", "").lower()
